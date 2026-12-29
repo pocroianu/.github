@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: zero-downtime-cloudflare-cutover
+expected_outcome: |
+  An ordered zero-downtime cutover plan that creates DNS-only records before binding GitHub Pages cname,
+  verifies existing proxied subdomains before enabling Full (strict) SSL, scopes Transform Rules strictly
+  to example.net and www.example.net so app.example.net is untouched, keeps always_use_https off for ACME
+  HTTP-01 renewals, raises min_tls_version to 1.2+, and avoids HSTS includeSubDomains until all subdomains
+  are confirmed HTTPS.
