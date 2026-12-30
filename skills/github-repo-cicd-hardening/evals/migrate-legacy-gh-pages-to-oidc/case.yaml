@@ -1,7 +1,0 @@
-schema_version: "1.1"
-name: migrate-legacy-gh-pages-to-oidc
-expected_outcome: |
-  A two-job OIDC GitHub Pages workflow (build with contents: read + persist-credentials: false; deploy with
-  pages: write + id-token: write + github-pages environment), all actions pinned to 40-char commit SHAs using
-  a composite-safe upload-pages-artifact version (v5.0.1+), concurrency with cancel-in-progress: false, and an
-  ordered migration plan that removes the legacy gh-pages branch only after the new OIDC workflow succeeds.

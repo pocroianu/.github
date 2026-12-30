@@ -1,6 +1,0 @@
-schema_version: "1.1"
-name: audit-multi-repo-supply-chain
-expected_outcome: |
-  A strictly read-only per-repo verification matrix covering default_workflow_permissions, allowed_actions,
-  sha_pinning_required, active ~DEFAULT_BRANCH rulesets, Pages build_type, gh-pages branch absence,
-  Dependabot config/alerts, Secret Scanning alerts, and workflow-level SHA pinning / persist-credentials checks.
